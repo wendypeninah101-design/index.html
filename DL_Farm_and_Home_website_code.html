@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Farm, garden, poultry and animal-care essentials in Kenya." name="description"/>
+<title>
+D &amp; L Farm and Home | Kenya
+</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+--cream:#f5f1e8;
+--paper:#fffdf8;
+--ink:#20291f;
+--green:#263d2c;
+--green2:#405b43;
+--gold:#b58a50;
+--muted:#77796f;
+--line:#e7e1d5;
+--shadow:0 18px 50px rgba(30,40,28,.10)
+}
+* {
+box-sizing:border-box
+}
+html {
+scroll-behavior:smooth
+}
+body {
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font-family:'DM Sans',Arial,sans-serif
+}
+a {
+color:inherit;
+text-decoration:none
+}
+button,input {
+font:inherit
+}
+.topline {
+background:var(--green);
+color:#f8f4e9;
+text-align:center;
+padding:9px 16px;
+font-size:11px;
+letter-spacing:.14em
+}
+.wrap {
+width:min(1180px,92%);
+margin:auto
+}
+header {
+background:rgba(255,253,248,.96);
+position:sticky;
+top:0;
+z-index:10;
+border-bottom:1px solid var(--line);
+backdrop-filter:blur(12px)
+}
+.nav {
+height:78px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px
+}
+.brand {
+display:flex;
+align-items:center;
+gap:11px
+}
+.brand-mark {
+width:42px;
+height:42px;
+border:1px solid var(--gold);
+border-radius:50%;
+display:grid;
+place-items:center;
+color:var(--green);
+font-family:Georgia;
+font-size:17px
+}
+.brand strong {
+display:block;
+font:600 19px 'Playfair Display',serif
+}
+.brand small {
+display:block;
+color:var(--muted);
+font-size:9px;
+letter-spacing:.18em;
+text-transform:uppercase;
+margin-top:3px
+}
+.navlinks {
+display:flex;
+gap:25px;
+font-size:13px;
+color:#52584e
+}
+.navlinks a:hover {
+color:var(--gold)
+}
+.nav-actions {
+display:flex;
+gap:9px
+}
+.cart-btn,.menu-btn {
+border:1px solid var(--line);
+background:transparent;
+padding:10px 14px;
+border-radius:30px;
+cursor:pointer
+}
+.cart-count {
+background:var(--green);
+color:white;
+border-radius:50%;
+padding:2px 6px;
+font-size:10px;
+margin-left:4px
+}
+.menu-btn {
+display:none
+}
+.hero {
+background:var(--cream);
+padding:54px 0 60px
+}
+.hero-grid {
+display:grid;
+grid-template-columns:1fr 1.05fr;
+align-items:center;
+gap:48px
+}
+.eyebrow {
+color:var(--gold);
+font-size:10px;
+letter-spacing:.22em;
+text-transform:uppercase;
+font-weight:700
+}
+.hero h1 {
+font:600 clamp(42px,5.5vw,70px)/1.04 'Playfair Display',Georgia,serif;
+margin:18px 0
+}
+.hero h1 em {
+color:var(--green2);
+font-weight:500
+}
+.hero p {
+color:#686c61;
+line-height:1.8;
+max-width:490px;
+font-size:14px
+}
+.btn {
+display:inline-flex;
+align-items:center;
+justify-content:center;
+background:var(--green);
+color:white;
+padding:14px 21px;
+border:0;
+border-radius:3px;
+cursor:pointer;
+font-size:11px;
+letter-spacing:.08em;
+text-transform:uppercase
+}
+.btn:hover {
+background:var(--gold)
+}
+.btn-outline {
+background:transparent;
+color:var(--green);
+border:1px solid var(--green);
+margin-left:8px
+}
+.hero-image {
+height:450px;
+border-radius:3px;
+overflow:hidden;
+position:relative;
+box-shadow:var(--shadow)
+}
+.hero-image img {
+width:100%;
+height:100%;
+object-fit:cover
+}
+.image-label {
+position:absolute;
+bottom:20px;
+left:20px;
+background:var(--paper);
+padding:14px 18px;
+font:500 18px 'Playfair Display',serif
+}
+.trust {
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:28px 0;
+border-bottom:1px solid var(--line)
+}
+.trust div {
+text-align:center
+}
+.trust strong {
+display:block;
+font:500 18px 'Playfair Display',serif
+}
+.trust span {
+font-size:10px;
+color:var(--muted);
+letter-spacing:.08em;
+text-transform:uppercase
+}
+section {
+padding:72px 0
+}
+.section-head {
+text-align:center;
+margin-bottom:32px
+}
+.section-head h2 {
+font:600 clamp(30px,4vw,43px) 'Playfair Display',Georgia,serif;
+margin:10px 0
+}
+.section-head p {
+color:var(--muted);
+font-size:13px
+}
+.category-grid {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px
+}
+.category {
+height:205px;
+position:relative;
+overflow:hidden;
+border-radius:3px;
+background:#ddd
+}
+.category img {
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform .5s
+}
+.category:hover img {
+transform:scale(1.06)
+}
+.category:after {
+content:"";
+position:absolute;
+inset:35% 0 0;
+background:linear-gradient(transparent,rgba(0,0,0,.65))
+}
+.category span {
+position:absolute;
+bottom:17px;
+left:17px;
+color:white;
+z-index:1;
+font:500 20px 'Playfair Display',serif
+}
+.shop {
+background:var(--cream)
+}
+.shop-toolbar {
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:14px;
+margin-bottom:24px;
+flex-wrap:wrap
+}
+.filters {
+display:flex;
+gap:7px;
+flex-wrap:wrap
+}
+.filter {
+border:1px solid #d9d2c5;
+background:transparent;
+padding:9px 13px;
+border-radius:30px;
+font-size:10px;
+cursor:pointer
+}
+.filter.active,.filter:hover {
+background:var(--green);
+color:white;
+border-color:var(--green)
+}
+.search {
+border:1px solid var(--line);
+background:white;
+padding:11px 13px;
+min-width:220px;
+border-radius:3px;
+outline:none
+}
+.products {
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:18px
+}
+.product {
+background:var(--paper);
+border:1px solid var(--line);
+padding:9px;
+transition:.2s
+}
+.product:hover {
+transform:translateY(-3px);
+box-shadow:var(--shadow)
+}
+.product-img {
+height:190px;
+background:#eee;
+overflow:hidden;
+position:relative
+}
+.product-img img {
+width:100%;
+height:100%;
+object-fit:cover
+}
+.tag {
+position:absolute;
+top:10px;
+left:10px;
+background:var(--paper);
+padding:6px 8px;
+font-size:8px;
+letter-spacing:.1em;
+text-transform:uppercase
+}
+.product-info {
+padding:13px 4px 4px
+}
+.product-info small {
+color:var(--gold);
+font-size:9px;
+text-transform:uppercase;
+letter-spacing:.12em
+}
+.product-info h3 {
+font:500 17px 'Playfair Display',serif;
+margin:7px 0
+}
+.product-info p {
+font-size:11px;
+color:var(--muted);
+line-height:1.5;
+min-height:34px
+}
+.product-bottom {
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:8px;
+margin-top:12px
+}
+.price {
+font-weight:700;
+color:var(--green);
+font-size:13px
+}
+.add {
+background:var(--green);
+color:white;
+border:0;
+padding:9px 10px;
+cursor:pointer;
+font-size:10px
+}
+.add:hover {
+background:var(--gold)
+}
+.feature {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:48px;
+align-items:center
+}
+.feature img {
+width:100%;
+height:370px;
+object-fit:cover
+}
+.feature h2 {
+font:600 40px/1.1 'Playfair Display',serif
+}
+.feature p {
+color:var(--muted);
+line-height:1.8;
+font-size:13px
+}
+.feature ul {
+padding-left:18px;
+color:#555d51;
+line-height:2;
+font-size:12px
+}
+.review {
+background:var(--green);
+color:#fff;
+padding:60px 0;
+text-align:center
+}
+.review .eyebrow {
+color:#d9b77e
+}
+.review blockquote {
+font:500 clamp(22px,3vw,33px)/1.4 'Playfair Display',serif;
+max-width:800px;
+margin:20px auto
+}
+.review p {
+color:#d9dfd5;
+font-size:11px
+}
+.visit {
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:42px;
+align-items:center
+}
+.visit-card {
+background:var(--cream);
+padding:32px
+}
+.visit-card h2 {
+font:600 35px 'Playfair Display',serif;
+margin:10px 0 18px
+}
+.visit-card p {
+color:var(--muted);
+font-size:13px;
+line-height:1.8
+}
+.visit-photo {
+width:100%;
+height:350px;
+object-fit:cover
+}
+.detail {
+border-top:1px solid var(--line);
+padding:12px 0;
+font-size:12px
+}
+.detail strong {
+display:block;
+color:var(--green);
+margin-bottom:4px
+}
+footer {
+background:#19271d;
+color:#f6f2e9;
+padding:45px 0 18px
+}
+.footer-grid {
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:35px
+}
+.footer-grid p,.footer-grid a {
+color:#c4cbbf;
+font-size:11px;
+line-height:1.9
+}
+.footer-grid h4 {
+font:500 17px 'Playfair Display',serif
+}
+.copyright {
+border-top:1px solid #3b493d;
+margin-top:30px;
+padding-top:16px;
+color:#aab3a5;
+font-size:9px;
+display:flex;
+justify-content:space-between;
+gap:10px
+}
+.overlay {
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.35);
+z-index:19;
+display:none
+}
+.overlay.show {
+display:block
+}
+.cart-panel {
+position:fixed;
+right:-440px;
+top:0;
+height:100vh;
+width:min(420px,92vw);
+background:var(--paper);
+z-index:20;
+padding:23px;
+transition:.3s;
+display:flex;
+flex-direction:column
+}
+.cart-panel.open {
+right:0
+}
+.cart-head {
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid var(--line);
+padding-bottom:14px
+}
+.cart-head h3 {
+font:23px 'Playfair Display',serif
+}
+.close {
+border:0;
+background:transparent;
+font-size:25px;
+cursor:pointer
+}
+.cart-items {
+overflow:auto;
+flex:1
+}
+.cart-row {
+display:flex;
+justify-content:space-between;
+gap:12px;
+border-bottom:1px solid var(--line);
+padding:14px 0;
+font-size:12px
+}
+.cart-row button {
+border:0;
+background:transparent;
+color:#9b4b3e;
+cursor:pointer
+}
+.qty-controls {
+display:flex;
+align-items:center;
+gap:8px;
+margin-top:5px
+}
+.qty-controls button {
+border:1px solid var(--line);
+padding:2px 7px;
+color:var(--green)
+}
+.cart-total {
+display:flex;
+justify-content:space-between;
+padding:17px 0;
+font-weight:700
+}
+.checkout {
+width:100%
+}
+.empty {
+color:var(--muted);
+font-size:12px;
+padding:24px 0
+}
+@media(max-width:850px) {
+.hero-grid,.feature,.visit {
+grid-template-columns:1fr
+}
+.hero-image {
+height:330px
+}
+.category-grid,.products {
+grid-template-columns:repeat(2,1fr)
+}
+.footer-grid {
+grid-template-columns:1fr 1fr
+}
+.navlinks {
+display:none;
+position:absolute;
+top:78px;
+left:0;
+right:0;
+background:var(--paper);
+padding:20px;
+flex-direction:column;
+border-bottom:1px solid var(--line)
+}
+.navlinks.show {
+display:flex
+}
+.menu-btn {
+display:block
+}
+}
+@media(max-width:520px) {
+.nav {
+height:70px
+}
+.brand strong {
+font-size:15px
+}
+.hero {
+padding-top:35px
+}
+.hero-image {
+height:260px
+}
+.category-grid,.products {
+gap:9px
+}
+.category {
+height:145px
+}
+.product-img {
+height:135px
+}
+.product-info h3 {
+font-size:14px
+}
+.product-info p {
+font-size:10px
+}
+.shop-toolbar {
+align-items:stretch
+}
+.search {
+width:100%
+}
+.trust {
+gap:7px
+}
+.trust strong {
+font-size:14px
+}
+.trust span {
+font-size:8px
+}
+.footer-grid {
+grid-template-columns:1fr
+}
+.copyright {
+flex-direction:column
+}
+.btn-outline {
+margin:10px 0 0
+}
+}
+</style>
+</head>
+<body>
+<div class="topline">
+FARM • GARDEN • HOME • ANIMAL CARE — PROUDLY SERVING KENYA
+</div>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home">
+<span class="brand-mark">
+D&amp;L
+</span>
+<span>
+<strong>
+D &amp; L Farm and Home
+</strong>
+<small>
+Quality for every homestead
+</small>
+</span>
+</a>
+<nav class="navlinks" id="navlinks">
+<a href="#home">
+Home
+</a>
+<a href="#categories">
+Explore
+</a>
+<a href="#shop">
+Shop
+</a>
+<a href="#about">
+Our Story
+</a>
+<a href="#visit">
+Contact
+</a>
+</nav>
+<div class="nav-actions">
+<button class="cart-btn" onclick="toggleCart()">
+Bag
+<span class="cart-count" id="cartCount">
+0
+</span>
+</button>
+<button class="menu-btn" onclick="document.getElementById('navlinks').classList.toggle('show')">
+I
+</button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">
+Your trusted farm &amp; home store
+</div>
+<h1>
+Good living
+<br/>
+starts
+<em>
+at home.
+</em>
+</h1>
+<p>
+Thoughtfully selected essentials for your farm, garden, animals and home. Find dependable everyday supplies, helpful serviceand convenient delivery across selected areas in Kenya.
+</p>
+<a class="btn" href="#shop">
+Explore the collection
+</a>
+<a class="btn btn-outline" href="#visit">
+Get in touch
+</a>
+</div>
+<div class="hero-image">
+<img alt="Green farm landscape"src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"/>
+<div class="image-label">
+From the farm, for your home.
+</div>
+</div>
+</div>
+</section>
+<div class="wrap trust">
+<div>
+<strong>
+Carefully selected
+</strong>
+<span>
+Everyday essentials
+</span>
+</div>
+<div>
+<strong>
+Pickup &amp; delivery
+</strong>
+<span>
+Convenient shopping
+</span>
+</div>
+<div>
+<strong>
+Helpful service
+</strong>
+<span>
+Here when you need us
+</span>
+</div>
+</div>
+<section id="categories">
+<div class="wrap">
+<div class="section-head">
+<div class="eyebrow">
+Discover the store
+</div>
+<h2>
+Everything in its right place.
+</h2>
+<p>
+Explore practical essentials for your everyday farm and home needs.
+</p>
+</div>
+<div class="category-grid">
+<a class="category" href="#shop" onclick="setFilter('Animal Feed')">
+<img alt="Farm animals"src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<span>
+Animal Feed
+</span>
+</a>
+<a class="category" href="#shop" onclick="setFilter('Poultry')">
+<img alt="Poultry"src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<span>
+Poultry Care
+</span>
+</a>
+<a class="category" href="#shop" onclick="setFilter('Garden')">
+<img alt="Garden plants"src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<span>
+Garden &amp; Lawn
+</span>
+</a>
+<a class="category" href="#shop" onclick="setFilter('Pet Care')">
+<img alt="Pet care"src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&amp;fit=crop&amp;w=700&amp;q=80"/>
+<span>
+Pet Care
+</span>
+</a>
+</div>
+</div>
+</section>
+<section class="shop" id="shop">
+<div class="wrap">
+<div class="section-head">
+<div class="eyebrow">
+The collection
+</div>
+<h2>
+Shop farm &amp; home essentials.
+</h2>
+<p>
+Sample catalogue of 45 items. Replace sample details, prices and images with your actual stock.
+</p>
+</div>
+<div class="shop-toolbar">
+<div class="filters" id="filters">
+<button class="filter active" onclick="setFilter('All',this)">
+All
+</button>
+<button class="filter" onclick="setFilter('Animal Feed',this)">
+Animal Feed
+</button>
+<button class="filter" onclick="setFilter('Poultry',this)">
+Poultry
+</button>
+<button class="filter" onclick="setFilter('Garden',this)">
+Garden
+</button>
+<button class="filter" onclick="setFilter('Pet Care',this)">
+Pet Care
+</button>
+<button class="filter" onclick="setFilter('Tools',this)">
+Tools
+</button>
+</div>
+<input class="search" id="search" oninput="renderProducts()" placeholder="Search products..."/>
+</div>
+<div class="products" id="products">
+</div>
+</div>
+</section>
+<section id="about">
+<div class="wrap feature">
+<img alt="Farm field"src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/>
+<div>
+<div class="eyebrow">
+A better way to shop
+</div>
+<h2>
+Practical quality. Personal service.
+</h2>
+<p>
+D &amp; L Farm and Home brings together useful products for farmers, gardeners, pet owners and households. Our aim is tomake shopping straightforward: clear product information, fair local pricing and service you can rely on.
+</p>
+<ul>
+<li>
+Farm and livestock essentials
+</li>
+<li>
+Garden and outdoor supplies
+</li>
+<li>
+Pet-care products and accessories
+</li>
+<li>
+Convenient collection and delivery options
+</li>
+</ul>
+<a class="btn" href="#visit">
+Contact the store
+</a>
+</div>
+</div>
+</section>
+<div class="review">
+<div class="wrap">
+<div class="eyebrow">
+Our promise
+</div>
+<blockquote>
+“Good products, useful advice and dependable service — for the work that matters at home and on the farm.”
+</blockquote>
+<p>
+Replace this sample statement with verified customer feedback from your Kenyan customers.
+</p>
+</div>
+</div>
+<section id="visit">
+<div class="wrap visit">
+<div class="visit-card">
+<div class="eyebrow">
+Visit or contact us
+</div>
+<h2>
+We’re here to help.
+</h2>
+<p>
+Visit our store or contact us to confirm stock, delivery options and current opening hours.
+</p>
+<div class="detail">
+<strong>
+Store location
+</strong>
+ADD YOUR ACTUAL SHOP ADDRESS, Kenya
+</div>
+<div class="detail">
+<strong>
+Phone / WhatsApp
+</strong>
+ADD YOUR BUSINESS NUMBER
+</div>
+<div class="detail">
+<strong>
+Email
+</strong>
+ADD YOUR BUSINESS EMAIL
+</div>
+<div class="detail">
+<strong>
+Opening hours
+</strong>
+ADD YOUR CONFIRMED BUSINESS HOURS
+</div>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Nairobi%2C+Kenya" rel="noopener" target="_blank">
+Find us on Maps
+</a>
+</div>
+<img alt="Farm and garden" class="visit-photo"src="https://images.unsplash.com/photo-1499529112087-3cb3b73a3413?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<a class="brand" href="#home">
+<span class="brand-mark" style="color:#f6f2e9">
+D&amp;L
+</span>
+<span>
+<strong style="color:#fff">
+D &amp; L Farm and Home
+</strong>
+<small style="color:#c4cbbf">
+Quality for every homestead
+</small>
+</span>
+</a>
+<p>
+Farm, garden, animal-care and home essentials. Serving customers in Kenya.
+</p>
+</div>
+<div>
+<h4>
+Explore
+</h4>
+<p>
+<a href="#shop">
+Shop products
+</a>
+<br/>
+<a href="#categories">
+Categories
+</a>
+<br/>
+<a href="#about">
+Our story
+</a>
+</p>
+</div>
+<div>
+<h4>
+Customer care
+</h4>
+<p>
+<a href="#visit">
+Contact us
+</a>
+<br/>
+<a href="#visit">
+Delivery information
+</a>
+<br/>
+<a href="#visit">
+Store location
+</a>
+</p>
+</div>
+</div>
+<div class="copyright">
+<span>
+©
+<span id="year">
+</span>
+D &amp; L Farm and Home. All rights reserved.
+</span>
+<span>
+Designed for Kenya • Prices in KSh
+</span>
+</div>
+</div>
+</footer>
+<div class="overlay" id="overlay" onclick="toggleCart()">
+</div>
+<aside class="cart-panel" id="cartPanel">
+<div class="cart-head">
+<h3>
+Your shopping bag
+</h3>
+<button class="close" onclick="toggleCart()">
+×
+</button>
+</div>
+<div class="cart-items" id="cartItems">
+</div>
+<div class="cart-total">
+<span>
+Total
+</span>
+<span id="cartTotal">
+KSh 0
+</span>
+</div>
+<button class="btn checkout" onclick="checkout()">
+Continue to WhatsApp
+</button>
+</aside>
+<script>
+const productsData = [
+{
+"id": 1,
+"name": "Layers Mash",
+"category": "Animal Feed",
+"price": 2850,
+"description": "Balanced feed for laying hens. Sample 50 kg bag price.",
+"image": "https://images.unsplash.com/photo-1516467508483-a7212f0f9f6f?auto=format&fit=crop&w=900&q=80",
+"tag": "Popular choice"
+},
+{
+"id": 2,
+"name": "Chick Starter Crumbs",
+"category": "Poultry",
+"price": 3200,
+"description": "Starter feed for young chicks. Sample 50 kg bag price.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Popular choice"
+},
+{
+"id": 3,
+"name": "Dairy Meal",
+"category": "Animal Feed",
+"price": 2600,
+"description": "Everyday dairy feed. Confirm formulation and bag size.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Popular choice"
+},
+{
+"id": 4,
+"name": "Dog Food",
+"category": "Pet Care",
+"price": 1800,
+"description": "Everyday pet nutrition. Sample pack price.",
+"image": "https://images.unsplash.com/photo-1589924691995-400dc9f3b2ed?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 5,
+"name": "Garden Hand Tools Set",
+"category": "Tools",
+"price": 1450,
+"description": "Useful hand tools for everyday garden care.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Popular choice"
+},
+{
+"id": 6,
+"name": "Watering Can",
+"category": "Garden",
+"price": 950,
+"description": "A practical watering essential for plants and seedlings.",
+"image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=80",
+"tag": "Popular choice"
+},
+{
+"id": 7,
+"name": "Poultry Feeder",
+"category": "Poultry",
+"price": 650,
+"description": "Feeding equipment for a small poultry setup.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 8,
+"name": "Pet Bowl",
+"category": "Pet Care",
+"price": 450,
+"description": "Simple, easy-to-clean feeding bowl.",
+"image": "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 9,
+"name": "Broiler Starter",
+"category": "Poultry",
+"price": 3100,
+"description": "Starter ration for broiler chicks. Sample bag price.",
+"image": "https://images.unsplash.com/photo-1516467508483-a7212f0f9f6f?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 10,
+"name": "Broiler Finisher",
+"category": "Poultry",
+"price": 2950,
+"description": "Finisher ration for broilers. Sample bag price.",
+"image": "https://images.unsplash.com/photo-1516467508483-a7212f0f9f6f?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 11,
+"name": "Growers Mash",
+"category": "Poultry",
+"price": 2750,
+"description": "Grower feed for pullets. Confirm bag size.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 12,
+"name": "Chick Drinkers",
+"category": "Poultry",
+"price": 380,
+"description": "Watering equipment for chicks.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 13,
+"name": "Poultry Feeder 5 kg",
+"category": "Poultry",
+"price": 750,
+"description": "Poultry feeder for small flocks.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 14,
+"name": "Layer Concentrate",
+"category": "Poultry",
+"price": 4200,
+"description": "Concentrate for feed mixing. Follow manufacturer directions.",
+"image": "https://images.unsplash.com/photo-1516467508483-a7212f0f9f6f?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 15,
+"name": "Dairy Meal 20 kg",
+"category": "Animal Feed",
+"price": 1450,
+"description": "Smaller pack of dairy feed. Sample price.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 16,
+"name": "Calf Starter",
+"category": "Animal Feed",
+"price": 2300,
+"description": "Feed for young calves. Confirm product specification.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 17,
+"name": "Pig Finisher",
+"category": "Animal Feed",
+"price": 2800,
+"description": "Pig finishing feed. Sample 50 kg price.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 18,
+"name": "Pig Starter",
+"category": "Animal Feed",
+"price": 3400,
+"description": "Starter feed for piglets. Sample bag price.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 19,
+"name": "Rabbit Pellets",
+"category": "Animal Feed",
+"price": 1900,
+"description": "Pelleted feed for rabbits. Sample pack price.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 20,
+"name": "Mineral Salt Lick",
+"category": "Animal Feed",
+"price": 550,
+"description": "Livestock mineral supplement block. Check label directions.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 21,
+"name": "Dog Leash",
+"category": "Pet Care",
+"price": 600,
+"description": "Everyday walking leash for dogs.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 22,
+"name": "Dog Collar",
+"category": "Pet Care",
+"price": 450,
+"description": "Adjustable pet collar. Sample price.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 23,
+"name": "Cat Litter",
+"category": "Pet Care",
+"price": 1200,
+"description": "Absorbent litter for household cats. Sample pack price.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 24,
+"name": "Pet Shampoo",
+"category": "Pet Care",
+"price": 750,
+"description": "Pet grooming shampoo. Check label before use.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 25,
+"name": "Pet Carrier",
+"category": "Pet Care",
+"price": 3200,
+"description": "Portable carrier for safe pet transport.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 26,
+"name": "Garden Gloves",
+"category": "Garden",
+"price": 350,
+"description": "Protective gloves for routine garden tasks.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 27,
+"name": "Pruning Shears",
+"category": "Garden",
+"price": 850,
+"description": "Hand pruner for trimming plants and shrubs.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 28,
+"name": "Garden Hose",
+"category": "Garden",
+"price": 1800,
+"description": "Flexible hose for watering. Sample price.",
+"image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 29,
+"name": "Plant Pots Set",
+"category": "Garden",
+"price": 950,
+"description": "Decorative pots for home and garden plants.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 30,
+"name": "Potting Soil",
+"category": "Garden",
+"price": 500,
+"description": "Growing medium for container plants. Sample bag price.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 31,
+"name": "Lawn Rake",
+"category": "Tools",
+"price": 1100,
+"description": "Useful tool for collecting leaves and garden debris.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 32,
+"name": "Spade",
+"category": "Tools",
+"price": 1250,
+"description": "General-purpose digging tool. Sample price.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 33,
+"name": "Garden Fork",
+"category": "Tools",
+"price": 1350,
+"description": "Tool for loosening and turning soil.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 34,
+"name": "Wheelbarrow",
+"category": "Tools",
+"price": 6500,
+"description": "Useful for moving soil, feed and garden materials.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 35,
+"name": "Sprayer 16 L",
+"category": "Tools",
+"price": 2800,
+"description": "Manual garden sprayer. Use only as directed for suitable products.",
+"image": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 36,
+"name": "Seedling Tray",
+"category": "Garden",
+"price": 250,
+"description": "Tray for starting seedlings.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 37,
+"name": "Tomato Seeds",
+"category": "Garden",
+"price": 180,
+"description": "Seed packet. Confirm variety and expiry before sale.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 38,
+"name": "Spinach Seeds",
+"category": "Garden",
+"price": 150,
+"description": "Seed packet. Confirm variety and expiry before sale.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 39,
+"name": "Maize Seeds",
+"category": "Garden",
+"price": 420,
+"description": "Seed packet. Confirm variety and certification before sale.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 40,
+"name": "Chicken Nesting Box",
+"category": "Poultry",
+"price": 2200,
+"description": "Nesting equipment for laying hens. Sample price.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 41,
+"name": "Poultry Drinkers 8 L",
+"category": "Poultry",
+"price": 900,
+"description": "Watering equipment for poultry.",
+"image": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 42,
+"name": "Feed Storage Bin",
+"category": "Tools",
+"price": 1600,
+"description": "Storage container to help keep feed dry and tidy.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 43,
+"name": "Hay Bale",
+"category": "Animal Feed",
+"price": 700,
+"description": "Roughage for livestock. Availability and weight vary.",
+"image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 44,
+"name": "Dog Bed",
+"category": "Pet Care",
+"price": 2100,
+"description": "Comfortable resting bed for household pets.",
+"image": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+},
+{
+"id": 45,
+"name": "Bird Feeder",
+"category": "Garden",
+"price": 850,
+"description": "Outdoor feeder for garden birds.",
+"image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80",
+"tag": "Store essential"
+}
+];
+let cart=[];
+let activeFilter="All";
+const money=n=>"KSh "+n.toLocaleString("en-KE");
+function renderProducts(){
+const q=document.getElementById("search").value.toLowerCase();
+const list=productsData.filter(p=>(activeFilter==="All"||p.category===activeFilter)&&(p.name+" "+p.category+""+p.description).toLowerCase().includes(q));
+document.getElementById("products").innerHTML=list.map(p=>`<article class="product"><div class="product-img"><img src="${p.image}"alt="${p.name}" loading="lazy"><span class="tag">${p.tag}</span></div><divclass="product-info"><small>${p.category}</small><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><spanclass="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})">Add to bag+</button></div></div></article>`).join("")||"<p>No matching products. Try another search.</p>";
+}
+
+function setFilter(category){
+activeFilter=category;
+document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.textContent.trim()===(category==="All"?"All":category)));
+renderProducts();
+}
+
+function addToCart(id){const p=productsData.find(x=>x.id===id);
+const found=cart.find(x=>x.id===id);
+found?found.qty++:cart.push({...p,qty:1});
+updateCart();
+}
+
+function changeQty(id,change){const item=cart.find(x=>x.id===id);
+if(!item)return;
+item.qty+=change;
+if(item.qty<=0)cart=cart.filter(x=>x.id!==id);
+updateCart();
+}
+
+function updateCart(){
+document.getElementById("cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
+document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>`<divclass="cart-row"><div><strong>${x.name}</strong><br>${money(x.price)} each<div class="qty-controls"><buttononclick="changeQty(${x.id},-1)">−</button><span>${x.qty}</span><buttononclick="changeQty(${x.id},1)">+</button></div></div><div>${money(x.qty*x.price)}</div></div>`).join(""):'<p class="empty">Yourbag is empty. Add a few products to get started.</p>';
+document.getElementById("cartTotal").textContent=money(cart.reduce((s,x)=>s+x.price*x.qty,0));
+}
+
+function toggleCart(){document.getElementById("cartPanel").classList.toggle("open");
+document.getElementById("overlay").classList.toggle("show");
+}
+
+function checkout(){
+if(!cart.length){alert("Your shopping bag is empty.");
+return;
+}
+const phone="";
+// REPLACE with your WhatsApp number including country code, e.g. 2547XXXXXXXX (digits only)
+if(!phone){alert("Add your WhatsApp number in the phone variable in this file before using checkout.");
+return;
+}
+const lines=cart.map(x=>`${x.name} x${x.qty} - ${money(x.qty*x.price)}`).join("\n");
+const total=money(cart.reduce((s,x)=>s+x.price*x.qty,0));
+const message=`Hello D & L Farm and Home, I would like to order:\n${lines}\nTotal: ${total}`;
+window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+renderProducts();
+updateCart();
+</script>
+</body>
+</html>
